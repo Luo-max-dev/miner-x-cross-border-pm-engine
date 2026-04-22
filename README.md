@@ -9,6 +9,7 @@
 - **ABN 校验**：对接 ABR 官方数据，验证公司活跃状态。
 - **决策者锁定**：利用 OSINT 技术寻找创始人、CEO 及关键决策人。
 - **自动化开发**：生成个性化的 B2B 破冰邮件。
+- **全模型适配**：本项目底层采用通用接口设计，支持通过修改 `.env` 中的 `MODEL_NAME` 和 `OPENAI_API_BASE` 接入任何兼容 OpenAI 格式的 LLM API（如 GPT-4o, Claude 3.5, DeepSeek, Llama 等）。
 
 ### 2. 🧠 PM Frameworks (产品管理框架)
 位于 `/pm_frameworks`，精选自 Dean Peters 的 PM 技能库，专注于跨境贸易：
